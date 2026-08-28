@@ -1,0 +1,1 @@
+This wiki contains some information on implementing logic and computation in FF.
