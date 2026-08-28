@@ -1,3 +1,3 @@
-### This wiki contains some information about implementing logic and computation in FF.
+This wiki contains some information about implementing logic and computation in FF.
 
-# **It is highly recommended to read the wiki pages in order!**
+### **It is highly recommended to read the wiki pages in order!**
