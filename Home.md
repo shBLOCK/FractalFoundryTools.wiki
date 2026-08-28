@@ -1,1 +1,1 @@
-Welcome to the FractalFoundryTools wiki!
+This wiki contains some information about implementing logic and computation in FF.
