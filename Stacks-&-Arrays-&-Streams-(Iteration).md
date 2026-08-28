@@ -39,6 +39,6 @@ Note that I added some extra length to belt connection part 3 to output to incre
 And here is a NF to collect a stream back into an array:
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5798d44a-22dc-4b2d-85db-858a1ce3628a" />
 The image marks 3 splitters that implement the logic:
-1. Route the start marker to the top input of the assembler as the "starting shape".
+1. Route the start marker to the top input of the assembler as the "starting shape", other shapes (including end marker) are routed to the other input of the assembler to be appended one-by-one to the array shape being constructed.
 2. Route shape to the red output if it contains the start marker, so the start marker can be destroyed.
 3. Route shape to output if it contains the end marker (the end marker gets disassembled off the array and gets destroyed, so the output is just the clean array shape without the marker shapes).
